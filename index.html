@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Trainer Online | Emagrecimento e Hipertrofia</title>
+
+<style>
+:root {
+  --pink: #e91e63;
+  --pink-light: #fde4ef;
+  --dark: #2f2f2f;
+  --gray: #666;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--white);
+  color: var(--dark);
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: var(--white);
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  z-index: 1000;
+}
+
+header h1 {
+  color: var(--pink);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin-left: 22px;
+  font-weight: 500;
+}
+
+.cta {
+  background: var(--pink);
+  color: var(--white);
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+/* SECTIONS */
+section {
+  padding: 120px 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  background: linear-gradient(135deg, var(--pink-light), var(--white));
+  padding-top: 170px;
+}
+
+.hero h2 {
+  font-size: 42px;
+  color: var(--pink);
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 19px;
+  color: var(--gray);
+  max-width: 720px;
+  margin: 0 auto 36px;
+}
+
+.btn {
+  background: var(--pink);
+  color: var(--white);
+  padding: 16px 36px;
+  border-radius: 40px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* GRID & CARDS */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  margin-top: 48px;
+}
+
+.card {
+  background: var(--white);
+  padding: 34px 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.07);
+  text-align: center;
+}
+
+.card h3 {
+  color: var(--pink);
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.card p {
+  color: var(--gray);
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 22px;
+  background: var(--pink);
+  color: var(--white);
+  padding: 10px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* PLANOS */
+.highlight {
+  border: 2px solid var(--pink);
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  background: var(--pink-light);
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--gray);
+}
+
+/* ANIMAÇÕES */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.9s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+  position: fixed;
+  bottom: 26px;
+  right: 26px;
+  background: #25d366;
+  color: #fff;
+  font-size: 26px;
+  padding: 16px 18px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.3);
+  z-index: 999;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Personal Online</h1>
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#planos">Planos</a>
+    <a href="#feedbacks">Resultados</a>
+    <a class="cta" href="https://wa.me/5583987805839" target="_blank">
+      WhatsApp
+    </a>
+  </nav>
+</header>
+
+<section class="hero reveal" id="inicio">
+  <h2>Treinos Online para Resultados Reais</h2>
+  <p>
+    Programas personalizados para <strong>emagrecimento</strong> e 
+    <strong>hipertrofia</strong>, com acompanhamento profissional, praticidade
+    e foco total na sua evolução.
+  </p>
+  <a class="btn" href="https://wa.me/5583987805839" target="_blank">
+    Falar com a Personal no WhatsApp
+  </a>
+</section>
+
+<section class="reveal">
+  <h2>Como posso te ajudar</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🔥 Emagrecimento</h3>
+      <p>
+        Estratégias eficientes para queima de gordura, definição corporal
+        e melhora do condicionamento.
+      </p>
+    </div>
+    <div class="card">
+      <h3>💪 Hipertrofia</h3>
+      <p>
+        Treinos estruturados para ganho de massa muscular,
+        força e evolução constante.
+      </p>
+    </div>
+    <div class="card">
+      <h3>📲 Acompanhamento Online</h3>
+      <p>
+        Suporte direto via WhatsApp, ajustes frequentes
+        e orientação profissional.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="planos">
+  <h2>Planos de Acompanhamento</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Mensal</h3>
+      <p>Ideal para iniciar sua jornada</p>
+      <a href="https://wa.me/5583987805839">Quero esse</a>
+    </div>
+
+    <div class="card highlight">
+      <h3>Trimestral</h3>
+      <p>Mais resultados com melhor custo-benefício</p>
+      <a href="https://wa.me/5583987805839">Mais escolhido</a>
+    </div>
+
+    <div class="card">
+      <h3>Premium</h3>
+      <p>Acompanhamento completo e prioritário</p>
+      <a href="https://wa.me/5583987805839">Quero esse</a>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" id="feedbacks">
+  <h2>Resultados de quem já treinou</h2>
+  <div class="grid">
+    <div class="card">
+      <p>“Em poucas semanas já senti diferença no corpo e na disposição.”</p>
+      <strong>- Aluna</strong>
+    </div>
+    <div class="card">
+      <p>“Treinos práticos, bem explicados e com acompanhamento de verdade.”</p>
+      <strong>- Aluno</strong>
+    </div>
+    <div class="card">
+      <p>“Finalmente consegui constância e resultados reais.”</p>
+      <strong>- Aluna</strong>
+    </div>
+  </div>
+</section>
+
+<section class="hero reveal">
+  <h2>Pronto(a) para transformar seu corpo?</h2>
+  <p>
+    Clique no botão abaixo, fale diretamente comigo no WhatsApp
+    e receba um plano pensado para você.
+  </p>
+  <a class="btn" href="https://wa.me/5583987805839" target="_blank">
+    Começar agora no WhatsApp
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Personal Trainer Online • Atendimento via WhatsApp</p>
+</footer>
+
+<a href="https://wa.me/5583987805839" target="_blank" class="whatsapp-float">💬</a>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+
+function revealOnScroll() {
+  reveals.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if (top < window.innerHeight - 120) {
+      el.classList.add('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+</body>
+</html>
